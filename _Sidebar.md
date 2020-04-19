@@ -1,2 +1,1 @@
-Introduction
-LinkedList
+[Introduction](https://github.com/kiranpalaka/MadMax/wiki/Tech-Interview-HandBook)
