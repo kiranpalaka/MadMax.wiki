@@ -1,2 +1,2 @@
-* [Introduction](https://github.com/kiranpalaka/MadMax/wiki/Tech-Interview-HandBook)
+* [Home-Introduction](https://github.com/kiranpalaka/MadMax/wiki)
 * [Linked List](https://github.com/kiranpalaka/MadMax/wiki/Linked-List)
