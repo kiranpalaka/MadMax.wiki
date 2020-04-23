@@ -12,7 +12,7 @@
 | wastes memory by pre-allocating memory| memory on demand |
 | access time : O(1) | O(N)|
 
-Type of Linked List :
+## Type of Linked List 
 * Single Linked List :(Key note) inorder to remove a node , we need to remember the previous node.
 * Doubly Linked List :(key note)Extra space for pointers (new pointers introduced to tackle the problem of linked list.
 * Circular Linked List:(Key Note) Should be very careful while traversing the list or else we could end up in infinite loop.
